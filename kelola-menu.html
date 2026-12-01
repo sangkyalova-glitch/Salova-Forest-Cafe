@@ -256,7 +256,7 @@
           <div style="display: flex; gap: 0.4rem; flex-wrap: wrap;">
             <button class="filter-btn admin-cat-btn active" data-cat="all">Semua (<span id="countAll">0</span>)</button>
             <button class="filter-btn admin-cat-btn" data-cat="signature">Signature Coffee</button>
-            <button class="filter-btn admin-cat-btn" data-cat="manual-brew">Manual Brew</button>
+            <button class="filter-btn admin-cat-btn" data-cat="manual-brew">Manual Brew &amp; Classic</button>
             <button class="filter-btn admin-cat-btn" data-cat="non-coffee">Non-Coffee</button>
             <button class="filter-btn admin-cat-btn" data-cat="main-course">Main Course</button>
             <button class="filter-btn admin-cat-btn" data-cat="pastry">Pastry &amp; Camilan</button>
@@ -315,7 +315,7 @@
             <label for="inputItemCategory" class="form-label">Kategori <span class="req">*</span></label>
             <select id="inputItemCategory" class="form-select" required>
               <option value="signature">Signature Coffee</option>
-              <option value="manual-brew">Manual Brew V60</option>
+              <option value="manual-brew">Manual Brew &amp; Classic</option>
               <option value="non-coffee">Non-Coffee &amp; Refresher</option>
               <option value="main-course">Main Course &amp; Bowls</option>
               <option value="pastry">Bakery, Pastry &amp; Camilan</option>
@@ -448,7 +448,7 @@
       tbody.innerHTML = filtered.map(item => `
         <tr>
           <td>
-            <img src="${item.image}" alt="${item.name}" class="menu-thumb" onerror="this.src='https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=200&q=80'">
+            <img src="${item.image}" alt="${item.name}" class="menu-thumb" onerror="this.src='assets/images/Butterscotch coffee.jpeg'">
           </td>
           <td>
             <strong style="color: var(--color-forest-dark); font-size: 1rem; display: block;">${item.name}</strong>
@@ -638,7 +638,7 @@
       // Determine categoryLabel
       const categoryLabels = {
         'signature': 'Signature Coffee',
-        'manual-brew': 'Manual Brew',
+        'manual-brew': 'Manual Brew & Classic',
         'non-coffee': 'Artisan Non-Coffee',
         'main-course': 'Main Course',
         'pastry': 'Bakery & Camilan'
@@ -719,12 +719,15 @@
  * File ini diekspor otomatis dari Panel Pengelola Menu ('kelola-menu.html')
  */
 
+const SALOVA_MENU_VERSION = '${typeof SALOVA_MENU_VERSION !== 'undefined' ? SALOVA_MENU_VERSION : '2026-assets-v1'}';
+
 const SALOVA_DEFAULT_MENU = ${JSON.stringify(items, null, 2)};
 
 function getSalovaMenu() {
   try {
+    const savedVersion = localStorage.getItem('salova_menu_version');
     const custom = localStorage.getItem('salova_custom_menu');
-    if (custom) {
+    if (custom && savedVersion === SALOVA_MENU_VERSION) {
       const parsed = JSON.parse(custom);
       if (Array.isArray(parsed) && parsed.length > 0) return parsed;
     }
@@ -736,6 +739,7 @@ function getSalovaMenu() {
 
 function saveSalovaMenu(menuList) {
   try {
+    localStorage.setItem('salova_menu_version', SALOVA_MENU_VERSION);
     localStorage.setItem('salova_custom_menu', JSON.stringify(menuList));
     return true;
   } catch (e) {
@@ -746,6 +750,7 @@ function saveSalovaMenu(menuList) {
 
 function resetSalovaMenu() {
   localStorage.removeItem('salova_custom_menu');
+  localStorage.removeItem('salova_menu_version');
   return [...SALOVA_DEFAULT_MENU];
 }
 `;
