@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Layanan reservasi meja resmi Salova Forest Cafe Lembang. Pilih area Pine Deck terbuka, Glasshouse kaca ber-AC, atau Gazebo privat keluarga tanpa biaya reservasi reguler.">
+  <title>Reservasi Meja &amp; Area — Salova Forest Cafe</title>
+
+  <!-- Favicon & Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <aside class="announcement-bar" aria-label="Informasi Operasional">
+    <div class="container announcement-content">
+      <span class="announcement-badge">Reservasi Tanpa DP</span>
+      <div class="announcement-text">
+        <span>Reservasi meja reguler 1–8 orang bebas biaya pemesanan (Gratis). Meja akan ditahan 20 menit dari waktu kedatangan.</span>
+      </div>
+      <button class="announcement-close" aria-label="Tutup Pengumuman">&times;</button>
+    </div>
+  </aside>
+
+  <!-- SITE HEADER / NAVIGATION -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="Beranda Salova Forest Cafe">
+        <svg class="logo-symbol" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 4C20 4 19 12 14 16C10 19.2 5 20 5 20C5 20 11 22 15 25C19 28 20 36 20 36C20 36 21 28 25 25C29 22 35 20 35 20C35 20 30 19.2 26 16C21 12 20 4 20 4Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 4V36" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2 3"/>
+          <circle cx="20" cy="20" r="2.5" fill="#C86D51"/>
+        </svg>
+        <div class="logo-text-wrapper">
+          <span class="logo-name">SALOVA</span>
+          <span class="logo-tagline">FOREST CAFE</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="galeri.html" class="nav-link">Galeri Suasana</a>
+        <a href="review.html" class="nav-link">Review</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="mobile-nav-toggle" aria-label="Buka Menu Navigasi Mobile">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="drawer-backdrop"></div>
+  <aside class="mobile-drawer" aria-label="Menu Mobile">
+    <div class="drawer-header">
+      <div class="brand-logo">
+        <div class="logo-text-wrapper">
+          <span class="logo-name">SALOVA</span>
+          <span class="logo-tagline">FOREST CAFE</span>
+        </div>
+      </div>
+      <button class="drawer-close" aria-label="Tutup Menu">&times;</button>
+    </div>
+    <nav class="drawer-nav-list">
+      <a href="index.html" class="drawer-nav-link">Home &rarr;</a>
+      <a href="menu.html" class="drawer-nav-link">Menu &amp; Katalog &rarr;</a>
+      <a href="galeri.html" class="drawer-nav-link">Galeri Suasana &rarr;</a>
+      <a href="reservation.html" class="drawer-nav-link active">Reservasi Meja &rarr;</a>
+      <a href="review.html" class="drawer-nav-link">Review Pengunjung &rarr;</a>
+      <a href="contact.html" class="drawer-nav-link">Contact &amp; Lokasi &rarr;</a>
+    </nav>
+  </aside>
+
+  <main>
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Pemesanan Tempat</span>
+        <h1 class="page-header-title">Reservasi Meja &amp; Area Favorit Anda</h1>
+        <p class="page-header-subtitle">
+          Pastikan kenyamanan Anda di bawah sejuknya naungan pinus atau gazebo privat keluarga tanpa khawatir kehabisan tempat saat tiba.
+        </p>
+      </div>
+    </section>
+
+    <!-- RESERVATION INTERACTIVE FORM SECTION -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="reservation-layout">
+          <!-- Main Form Card -->
+          <div class="reservation-form-card">
+            <form id="reservationForm">
+              <!-- Section 1: Data Pemesan -->
+              <div style="margin-bottom: 2rem;">
+                <h3 style="font-family: var(--font-heading); font-size: 1.35rem; color: var(--color-forest-dark); margin-bottom: 0.5rem;">
+                  1. Informasi Pemesan
+                </h3>
+                <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-bottom: 1.5rem;">
+                  Konfirmasi kode booking dan lokasi meja akan dikirimkan langsung ke nomor WhatsApp Anda.
+                </p>
+
+                <div class="form-group">
+                  <label for="resName" class="form-label">Nama Lengkap <span class="req">*</span></label>
+                  <input type="text" id="resName" class="form-input" placeholder="Masukkan nama Anda (cth: Sarah Gunawan)" required>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="resPhone" class="form-label">Nomor WhatsApp Aktif <span class="req">*</span></label>
+                    <input type="tel" id="resPhone" class="form-input" placeholder="08xxxxxxxxxx" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="resEmail" class="form-label">Alamat Email</label>
+                    <input type="email" id="resEmail" class="form-input" placeholder="email@domain.com">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Section 2: Jadwal & Tamu -->
+              <div style="margin-bottom: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border-light);">
+                <h3 style="font-family: var(--font-heading); font-size: 1.35rem; color: var(--color-forest-dark); margin-bottom: 0.5rem;">
+                  2. Jadwal Kunjungan &amp; Jumlah Tamu
+                </h3>
+                <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-bottom: 1.5rem;">
+                  Pilih tanggal kedatangan dan sesi waktu yang Anda inginkan.
+                </p>
+
+                <div class="form-grid-2" style="margin-bottom: 1.5rem;">
+                  <div class="form-group">
+                    <label for="resDate" class="form-label">Tanggal Kedatangan <span class="req">*</span></label>
+                    <input type="date" id="resDate" class="form-input" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Jumlah Tamu <span class="req">*</span></label>
+                    <div style="display: flex; align-items: center; gap: 0.75rem; background-color: var(--color-cream-bg); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 0.45rem 1rem;">
+                      <button type="button" id="btnGuestMinus" class="qty-btn" style="width: 32px; height: 32px; font-size: 1.2rem;">−</button>
+                      <span id="guestCountDisplay" style="font-weight: 700; font-size: 1.1rem; color: var(--color-forest-dark); min-width: 40px; text-align: center;">2</span>
+                      <button type="button" id="btnGuestPlus" class="qty-btn" style="width: 32px; height: 32px; font-size: 1.2rem;">+</button>
+                      <span style="font-size: 0.85rem; color: var(--color-text-muted); margin-left: auto;">Orang</span>
+                      <input type="hidden" id="resGuests" value="2">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Pilihan Sesi Waktu <span class="req">*</span></label>
+                  <div class="time-slot-grid">
+                    <div class="time-slot-pill" data-time="09:00 (Pagi Berkabut)">09:00 WIB<br><small style="font-size: 0.7rem; font-weight: normal;">Pagi Kabut</small></div>
+                    <div class="time-slot-pill" data-time="12:00 (Siang Teduh WFC)">12:00 WIB<br><small style="font-size: 0.7rem; font-weight: normal;">Siang Teduh</small></div>
+                    <div class="time-slot-pill selected" data-time="16:30 (Sunset Golden Hour)">16:30 WIB<br><small style="font-size: 0.7rem; font-weight: normal;">Golden Hour</small></div>
+                    <div class="time-slot-pill" data-time="19:00 (Malam Syahdu Pinus)">19:00 WIB<br><small style="font-size: 0.7rem; font-weight: normal;">Malam Hangat</small></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Section 3: Pilihan Zona Area -->
+              <div style="margin-bottom: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border-light);">
+                <h3 style="font-family: var(--font-heading); font-size: 1.35rem; color: var(--color-forest-dark); margin-bottom: 0.5rem;">
+                  3. Pilihan Zona Area Meja
+                </h3>
+                <p style="font-size: 0.88rem; color: var(--color-text-muted); margin-bottom: 1.5rem;">
+                  Pilih suasana tempat duduk yang paling sesuai dengan kebutuhan kunjungan Anda.
+                </p>
+
+                <div class="zone-grid">
+                  <!-- Zone 1 -->
+                  <div class="zone-option-card selected">
+                    <input type="radio" name="resZone" value="Pine Deck Open Air" class="zone-radio" checked>
+                    <span class="zone-badge">Outdoor Populer</span>
+                    <h4 class="zone-name">Pine Deck Open Air</h4>
+                    <p class="zone-capacity">Di bawah naungan kanopi pinus • Kapasitas 2–6 orang</p>
+                  </div>
+
+                  <!-- Zone 2 -->
+                  <div class="zone-option-card">
+                    <input type="radio" name="resZone" value="Glasshouse Sanctuary" class="zone-radio">
+                    <span class="zone-badge">Indoor Estetik</span>
+                    <h4 class="zone-name">Glasshouse Sanctuary</h4>
+                    <p class="zone-capacity">Berdinding kaca bening, ber-AC, bebas hujan • Kapasitas 2–8 orang</p>
+                  </div>
+
+                  <!-- Zone 3 -->
+                  <div class="zone-option-card">
+                    <input type="radio" name="resZone" value="Gazebo Kayu Privat" class="zone-radio">
+                    <span class="zone-badge">Santai Keluarga</span>
+                    <h4 class="zone-name">Gazebo Kayu Privat</h4>
+                    <p class="zone-capacity">Semi-outdoor beratap dengan bantal empuk • Kapasitas 4–10 orang</p>
+                  </div>
+
+                  <!-- Zone 4 -->
+                  <div class="zone-option-card">
+                    <input type="radio" name="resZone" value="Meja WFC Sunyi" class="zone-radio">
+                    <span class="zone-badge">Khusus Kerja</span>
+                    <h4 class="zone-name">Meja WFC Sunyi</h4>
+                    <p class="zone-capacity">Kursi ergonomis, colokan melimpah, Wi-Fi kencang • 1–4 orang</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Section 4: Catatan Khusus -->
+              <div class="form-group" style="margin-bottom: 2.5rem;">
+                <label for="resNotes" class="form-label">Permintaan Khusus / Catatan Tambahan (Opsional)</label>
+                <textarea id="resNotes" class="form-textarea" rows="3" placeholder="Contoh: Butuh high chair balita, area bebas asap rokok, atau perayaan ulang tahun kecil..."></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-terracotta btn-lg" style="width: 100%;">
+                <span>Konfirmasi Reservasi &amp; Dapatkan Kode Booking</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </button>
+              <p style="font-size: 0.8rem; color: var(--color-text-muted); text-align: center; margin-top: 1rem;">
+                🔒 Data Anda aman dan hanya digunakan untuk konfirmasi meja oleh staf Salova Forest Cafe.
+              </p>
+            </form>
+          </div>
+
+          <!-- Sticky Sidebar Summary -->
+          <div class="reservation-sidebar">
+            <div class="reservation-summary-card">
+              <h3 class="summary-header">Ringkasan Reservasi</h3>
+              <div class="summary-list">
+                <div class="summary-item">
+                  <span class="summary-label">Nama Pemesan</span>
+                  <span class="summary-val" id="summaryName">Nama Anda</span>
+                </div>
+                <div class="summary-item">
+                  <span class="summary-label">Tanggal</span>
+                  <span class="summary-val" id="summaryDate">-</span>
+                </div>
+                <div class="summary-item">
+                  <span class="summary-label">Sesi Waktu</span>
+                  <span class="summary-val" id="summaryTime">16:30 (Sunset Golden Hour)</span>
+                </div>
+                <div class="summary-item">
+                  <span class="summary-label">Jumlah Tamu</span>
+                  <span class="summary-val" id="summaryGuests">2 Orang</span>
+                </div>
+                <div class="summary-item">
+                  <span class="summary-label">Zona Area</span>
+                  <span class="summary-val" id="summaryZone" style="color: var(--color-terracotta);">Pine Deck Open Air</span>
+                </div>
+                <div class="summary-item" style="border-top: 1px dashed var(--color-border); padding-top: 0.85rem; margin-top: 0.5rem;">
+                  <span class="summary-label">Biaya Reservasi</span>
+                  <span class="summary-val" style="color: #4CAF50;">GRATIS (Tanpa DP)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Perks Box -->
+            <div class="reservation-perks-box">
+              <h4 class="perks-title">
+                <span>🌲</span>
+                <span>Fasilitas Termasuk:</span>
+              </h4>
+              <div class="perks-list">
+                <div class="perks-item">Meja ditahan hingga 20 menit dari jadwal</div>
+                <div class="perks-item">Free Welcome Drink Teh Herbal Hangat Salova</div>
+                <div class="perks-item">Akses prioritas tempat parkir terdekat</div>
+                <div class="perks-item">Otomatis dialihkan ke area beratap bila hujan</div>
+              </div>
+            </div>
+
+            <!-- Ketentuan Singkat -->
+            <div style="background-color: #FFFFFF; border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 1.5rem; font-size: 0.82rem; color: var(--color-text-secondary); line-height: 1.6;">
+              <strong style="color: var(--color-forest-dark); display: block; margin-bottom: 0.4rem;">Ketentuan Kunjungan:</strong>
+              • Untuk rombongan di atas 10 orang atau acara khusus/gathering, mohon hubungi WhatsApp kami langsung.<br>
+              • Dilarang membawa makanan dan minuman berat dari luar kafe.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       BOOKING CONFIRMATION MODAL
+       ========================================== -->
+  <div class="modal-overlay" id="bookingModal" aria-hidden="true" role="dialog">
+    <div class="modal-card">
+      <button class="modal-close-btn" aria-label="Tutup Tiket">&times;</button>
+      <div class="modal-icon-circle">🌲</div>
+      <h3 class="modal-title">Reservasi Anda Berhasil!</h3>
+      <p class="modal-subtitle">
+        Terima kasih telah memilih Salova Forest Cafe. Meja Anda telah terdaftar dalam sistem reservasi kami.
+      </p>
+
+      <div class="modal-ticket-box">
+        <div style="text-align: center; margin-bottom: 1rem;">
+          <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-text-muted);">Kode Booking Resmi</span>
+          <div style="font-family: var(--font-heading); font-size: 1.8rem; font-weight: 700; color: var(--color-forest); letter-spacing: 0.08em;" id="modalBookingCode">SLV-2026-PIN</div>
+        </div>
+        <div class="summary-list" style="font-size: 0.88rem;">
+          <div class="summary-item">
+            <span class="summary-label">Nama:</span>
+            <span class="summary-val" id="modalCustName">-</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Tanggal:</span>
+            <span class="summary-val" id="modalCustDate">-</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Waktu:</span>
+            <span class="summary-val" id="modalCustTime">-</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Area Meja:</span>
+            <span class="summary-val" id="modalCustZone">-</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Jumlah Tamu:</span>
+            <span class="summary-val" id="modalCustGuests">-</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+        <button id="btnModalWhatsApp" class="btn btn-terracotta" style="width: 100%;">
+          <span>Kirim Konfirmasi ke WhatsApp Staff &rarr;</span>
+        </button>
+        <button id="btnCopyBookingCode" class="btn btn-outline-forest" style="width: 100%;">
+          <span>Salin Kode Booking</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <svg class="logo-symbol" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="color: #FAF8F5;">
+              <path d="M20 4C20 4 19 12 14 16C10 19.2 5 20 5 20C5 20 11 22 15 25C19 28 20 36 20 36C20 36 21 28 25 25C29 22 35 20 35 20C35 20 30 19.2 26 16C21 12 20 4 20 4Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M20 4V36" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2 3"/>
+              <circle cx="20" cy="20" r="2.5" fill="#C86D51"/>
+            </svg>
+            <div class="logo-text-wrapper">
+              <span class="logo-name">SALOVA</span>
+              <span class="logo-tagline" style="color: #E8B4A2;">FOREST CAFE</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            Kafe bernuansa alam terbuka kontemporer di kaki bukit pinus Lembang. Ruang singgah estetik untuk menikmati kopi, meredakan kepenatan, dan berkumpul dalam kehangatan.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Jelajahi</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="menu.html" class="footer-link">Menu &amp; Pesanan</a></li>
+            <li><a href="galeri.html" class="footer-link">Galeri Suasana</a></li>
+            <li><a href="reservation.html" class="footer-link">Reservasi Meja</a></li>
+            <li><a href="review.html" class="footer-link">Review &amp; Komunitas</a></li>
+            <li><a href="contact.html" class="footer-link">Kontak &amp; Rute</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Kunjungan</h4>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">📍</span>
+            <span>Jl. Lembah Pinus Asri No. 88, Cikole, Lembang, Jawa Barat 40391</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">🕒</span>
+            <span>
+              <strong>Senin – Kamis:</strong> 09:00 – 22:00 WIB<br>
+              <strong>Jumat – Minggu:</strong> 08:00 – 23:00 WIB
+            </span>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Warta Hutan Pinus</h4>
+          <p class="footer-newsletter-text">
+            Dapatkan info promo akhir pekan dan jadwal live acoustic langsung di email Anda.
+          </p>
+          <form class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Masukkan alamat email..." required aria-label="Alamat Email">
+            <button type="submit" class="btn btn-terracotta btn-sm">Langganan</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Salova Forest Cafe. Seluruh hak cipta dilindungi undang-undang.</div>
+        <div class="footer-socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="Instagram">IG</a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="TikTok">TK</a>
+          <a href="https://wa.me/6282132647158" target="_blank" rel="noopener" class="social-icon-btn" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING FOREST AMBIENCE CONTROLLER -->
+  <div class="forest-ambience-floater">
+    <button class="btn-ambience" title="Dengarkan Suara Angin & Ketenangan Hutan">
+      <div class="soundwave-bars">
+        <span class="soundwave-bar"></span>
+        <span class="soundwave-bar"></span>
+        <span class="soundwave-bar"></span>
+        <span class="soundwave-bar"></span>
+      </div>
+      <span class="ambience-status-text">Suara Alam Hutan</span>
+    </button>
+  </div>
+
+  <div class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/reservation.js"></script>
+</body>
+</html>

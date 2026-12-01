@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Salova Forest Cafe — Kopi, Alam, & Ketenangan. Nikmati suasana pilihan di tengah rimbunnya hutan pinus dan udara pegunungan yang sejuk. Destinasi kuliner dan healing kontemporer di Nganjuk.">
+  <meta name="keywords" content="Salova Forest Cafe, Kafe Alam Nganjuk, Coffee Shop Hutan Pinus, Work From Cafe Bandung, Tempat Healing Sejuk">
+  <title>Salova Forest Cafe — Kopi, Alam, & Ketenangan</title>
+
+  <!-- Favicon & Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       ANNOUNCEMENT BAR
+       ========================================== -->
+  <aside class="announcement-bar" aria-label="Informasi Operasional">
+    <div class="container announcement-content">
+      <span class="announcement-badge">Info Terkini</span>
+      <div class="announcement-text">
+        <span>Buka setiap hari • Weekdays 09:00 - 22:00 | Weekend 08:00 - 23:00 WIB</span>
+        <span>•</span>
+        <span>Promo Akhir Pekan: Sunset Acoustic & Free Artisan Pastry untuk reservasi Gazebo Pinus.</span>
+        <a href="menu.html" class="announcement-link">Lihat Menu &amp; Pesan &rarr;</a>
+      </div>
+      <button class="announcement-close" aria-label="Tutup Pengumuman">&times;</button>
+    </div>
+  </aside>
+
+  <!-- ==========================================
+       SITE HEADER / NAVIGATION
+       ========================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo" aria-label="Beranda Salova Forest Cafe">
+        <svg class="logo-symbol" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 4C20 4 19 12 14 16C10 19.2 5 20 5 20C5 20 11 22 15 25C19 28 20 36 20 36C20 36 21 28 25 25C29 22 35 20 35 20C35 20 30 19.2 26 16C21 12 20 4 20 4Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 4V36" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2 3"/>
+          <circle cx="20" cy="20" r="2.5" fill="#C86D51"/>
+        </svg>
+        <div class="logo-text-wrapper">
+          <span class="logo-name">SALOVA</span>
+          <span class="logo-tagline">FOREST CAFE</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="galeri.html" class="nav-link">Galeri Suasana</a>
+        <a href="review.html" class="nav-link">Review</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="mobile-nav-toggle" aria-label="Buka Menu Navigasi Mobile">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="drawer-backdrop"></div>
+  <aside class="mobile-drawer" aria-label="Menu Mobile">
+    <div class="drawer-header">
+      <div class="brand-logo">
+        <div class="logo-text-wrapper">
+          <span class="logo-name">SALOVA</span>
+          <span class="logo-tagline">FOREST CAFE</span>
+        </div>
+      </div>
+      <button class="drawer-close" aria-label="Tutup Menu">&times;</button>
+    </div>
+    <nav class="drawer-nav-list">
+      <a href="index.html" class="drawer-nav-link active">Home &rarr;</a>
+      <a href="menu.html" class="drawer-nav-link">Menu &amp; Katalog &rarr;</a>
+      <a href="galeri.html" class="drawer-nav-link">Galeri Suasana &rarr;</a>
+      <a href="reservation.html" class="drawer-nav-link">Reservasi Meja &rarr;</a>
+      <a href="review.html" class="drawer-nav-link">Review Pengunjung &rarr;</a>
+      <a href="contact.html" class="drawer-nav-link">Contact &amp; Lokasi &rarr;</a>
+    </nav>
+    <div class="drawer-footer" style="display: flex; flex-direction: column; gap: 0.75rem;">
+      <a href="menu.html" class="btn btn-forest" style="width: 100%; text-align: center;">🛍️ Daftar Pesanan</a>
+      <a href="reservation.html" class="btn btn-terracotta" style="width: 100%; text-align: center;">🪑 Reservasi Meja</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ==========================================
+         HERO SECTION (ORGANIC EDITORIAL)
+         ========================================== -->
+    <section class="hero-home" aria-label="Hero Salova Forest Cafe">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Text Narrative -->
+          <div class="hero-content">
+            <div class="hero-weather-wrapper">
+              <div class="weather-chip">
+                <span class="indicator-dot"></span>
+                <span>Hutan Pinus Cikole:</span>
+                <strong class="live-temp-text">19°C • Sejuk Berangin</strong>
+              </div>
+            </div>
+
+            <span class="eyebrow">Contemporary Nature &amp; Forest Sanctuary</span>
+            <h1 class="hero-headline">
+              Kopi, Alam, &amp;<br>
+              <span class="highlight-italic">Ketenangan.</span>
+            </h1>
+
+            <p class="hero-description">
+              Salova Forest Cafe menghadirkan perpaduan pengalaman menikmati seduhan kopi Nusantara pilihan dan hidangan hangat rumahan di tengah rimbunnya kanopi pohon pinus dan segarnya udara pegunungan berketinggian 1.400 mdpl.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="menu.html" class="btn btn-terracotta btn-lg">
+                <span>Jelajahi Menu</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+              <a href="reservation.html" class="btn btn-outline-forest btn-lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                <span>Reservasi Meja</span>
+              </a>
+            </div>
+
+            <!-- Stats Highlight -->
+            <div class="hero-stats-row">
+              <div class="stat-item">
+                <span class="stat-number">1.400</span>
+                <span class="stat-label">Meter Dpl Ketinggian</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Biji Kopi Nusantara</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">4.9 / 5</span>
+                <span class="stat-label">1.280+ Ulasan Pengunjung</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Visual Composition -->
+          <div class="hero-visual-composition">
+            <div class="hero-main-img-card">
+              <img src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=1200&q=80" alt="Suasana kabut dan rimbunnya hutan pinus Salova Forest Cafe" loading="eager">
+            </div>
+
+            <!-- Floating Badge: Nature Sanctuary -->
+            <div class="hero-floating-badge">
+              <div class="floating-badge-icon">🌲</div>
+              <div class="floating-badge-text">
+                <span class="floating-badge-title">Pure Pine Air</span>
+                <span class="floating-badge-sub">Bebas Polusi &amp; Asri</span>
+              </div>
+            </div>
+
+            <!-- Secondary Image Card: Artisan Pour Over -->
+            <div class="hero-secondary-card">
+              
+              <div class="hero-secondary-title">
+              <div class="hero-secondary-desc">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         BRAND PHILOSOPHY & STORY SECTION
+         ========================================== -->
+    <section class="section section-white" aria-labelledby="philosophy-title">
+      <div class="container">
+        <div class="story-grid">
+          <!-- Asymmetric Image Mosaic -->
+          <div class="story-mosaic">
+            <div class="mosaic-item">
+              <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Area duduk kayu Salova menghadap hutan" loading="lazy">
+            </div>
+            <div class="mosaic-item">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Latte art hangat di cangkir keramik tanah liat" loading="lazy">
+            </div>
+            <div class="mosaic-item">
+              <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=600&q=80" alt="Sinar matahari menembus pohon pinus pegunungan" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Story Text Content -->
+          <div class="story-content">
+            <span class="eyebrow">Filosofi &amp; Cerita Kami</span>
+            <h2 id="philosophy-title" class="section-title">
+              Menemukan Kembali Detak Waktu di Bawah Naungan Pinus
+            </h2>
+            <p class="section-desc" style="margin-bottom: 1.4rem;">
+              Salova lahir dari kerinduan sederhana: sebuah ruang di mana manusia dan alam dapat kembali saling mendengar. Di tengah hiruk pikuk keseharian, kami merangkai sudut santai yang hangat dan bersahaja dengan sentuhan alami khas Salova Forest Cafe, yang menenangkan.
+            </p>
+            <p class="section-desc" style="margin-bottom: 2rem;">
+              Di sini, kami percaya setiap tegukan bukan sekadar pelepas dahaga atau lapar, melainkan sebuah ritual jeda. Disajikan dengan penuh kehangatan dalam suasana yang akrab dan nyaman, setiap sudutnya siap menemani Anda membaca buku, bekerja dengan tenang, atau sekadar berbincang santai bersama orang-orang terdekat.
+            </p>
+
+            <div class="story-quote-card">
+              <p class="story-quote-text">
+                "Kami tidak merusak kontur alam untuk membangun Salova. Kami membiarkan pepohonan pinus yang menentukan di mana meja dan jalan setapak kayu kami berdiri."
+              </p>
+              <span class="story-quote-author">— Sangkya Lova, Head Founder &amp; Coffee Curator</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         4 PILLARS / KEUNGGULAN UTAMA
+         ========================================== -->
+    <section class="section section-cream" aria-labelledby="pillars-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Mengapa Memilih Salova</span>
+          <h2 id="pillars-title" class="section-title">Harmoni Suasana &amp; Kualitas Tanpa Kompromi</h2>
+          <p class="section-desc">
+            Dirancang secara matang untuk memenuhi kebutuhan relaksasi diri, perjumpaan keluarga, hingga ruang kerja produktif yang damai.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <!-- Pillar 1 -->
+          <div class="pillar-card">
+            <div class="pillar-icon-box">🌲</div>
+            <h3 class="pillar-title">Udara Sejuk Pinus 1.400 mdpl</h3>
+            <p class="pillar-desc">
+              Ketinggian pegunungan menghadirkan suhu alami 17–22°C tanpa polusi kota. Dikelilingi hutan pinus yang meredam kebisingan dan menyegarkan pikiran.
+            </p>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="pillar-card">
+            <div class="pillar-icon-box">☕</div>
+            <h3 class="pillar-title">Biji Kopi Nusantara Pilihan</h3>
+            <p class="pillar-desc">
+              100% Arabika specialty grade yang dipanen langsung dari perkebunan Puntang, Gayo, Kerinci, dan Ijen, lalu dipanggang dengan profil sangrai segar.
+            </p>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="pillar-card">
+            <div class="pillar-icon-box">📸</div>
+            <h3 class="pillar-title">Spot Duduk &amp; Gazebo Estetik</h3>
+            <p class="pillar-desc">
+              Deck kayu melayang di antara kanopi pinus, glasshouse terang benderang, serta gazebo privat yang terintegrasi indah dengan lanskap lereng bukit.
+            </p>
+          </div>
+
+          <!-- Pillar 4 -->
+          <div class="pillar-card">
+            <div class="pillar-icon-box">💻</div>
+            <h3 class="pillar-title">Ramah WFC &amp; Keluarga</h3>
+            <p class="pillar-desc">
+              Dilengkapi koneksi Wi-Fi serat optik 100 Mbps berkecepatan tinggi, colokan di tiap sudut meja kerja, area luas ramah anak, dan ramah hewan peliharaan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CUPLIKAN MENU ANDALAN (SIGNATURE)
+         ========================================== -->
+    <section class="section section-white" aria-labelledby="signature-menu-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Kurasi Rasa</span>
+          <h2 id="signature-menu-title" class="section-title">Menu Andalan Salova Forest</h2>
+          <p class="section-desc">
+            Racikan minuman khas beraroma herbal alami serta santapan rumahan yang menghangatkan tubuh di tengah sejuknya kabut.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <!-- Item 1 -->
+          <article class="menu-card">
+            <div class="menu-card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=80" alt="Kopi Pinus Nira Salova" class="menu-card-img" loading="lazy">
+              <span class="menu-card-badge">Signature Best Seller</span>
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-card-category">Signature Coffee</span>
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Kopi Pinus Nira</h3>
+                <span class="menu-card-price">Rp 36.000</span>
+              </div>
+              <p class="menu-card-desc">
+                Espresso double shot dipadukan susu oat gurih, nira aren murni organik, serta distilasi aroma rosemary pinus segar.
+              </p>
+              <div class="menu-flavor-tags">
+                <span class="flavor-tag">Gula Aren</span>
+                <span class="flavor-tag">Pine Herbal</span>
+                <span class="flavor-tag">Creamy</span>
+              </div>
+              <div class="menu-card-actions">
+                <a href="menu.html" class="btn-add-order">
+                  <span>Lihat Selengkapnya &rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="menu-card">
+            <div class="menu-card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Smoked Brisket Pinus Rice Bowl" class="menu-card-img" loading="lazy">
+              <span class="menu-card-badge">Chef's Special</span>
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-card-category">Main Course</span>
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Smoked Brisket Rice Bowl</h3>
+                <span class="menu-card-price">Rp 58.000</span>
+              </div>
+              <p class="menu-card-desc">
+                Daging sapi brisket asap selama 12 jam dengan kayu pinus, disajikan dengan nasi daun jeruk hangat, telur mata sapi, dan sambal matah.
+              </p>
+              <div class="menu-flavor-tags">
+                <span class="flavor-tag">Smoky Beef</span>
+                <span class="flavor-tag">Sambal Segar</span>
+                <span class="flavor-tag">Daun Jeruk</span>
+              </div>
+              <div class="menu-card-actions">
+                <a href="menu.html" class="btn-add-order">
+                  <span>Lihat Selengkapnya &rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="menu-card">
+            <div class="menu-card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Caramelized Apple Cinnamon Croissant" class="menu-card-img" loading="lazy">
+              <span class="menu-card-badge">Freshly Baked</span>
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-card-category">Artisan Bakery</span>
+              <div class="menu-card-header">
+                <h3 class="menu-card-title">Apple Cinnamon Croissant</h3>
+                <span class="menu-card-price">Rp 34.000</span>
+              </div>
+              <p class="menu-card-desc">
+                Croissant renyah berlapis butter Prancis dengan isian apel panggang kayu manis madu dan taburan almond panggang renyah.
+              </p>
+              <div class="menu-flavor-tags">
+                <span class="flavor-tag">Flaky Butter</span>
+                <span class="flavor-tag">Sweet Apple</span>
+                <span class="flavor-tag">Almond</span>
+              </div>
+              <div class="menu-card-actions">
+                <a href="menu.html" class="btn-add-order">
+                  <span>Lihat Selengkapnya &rarr;</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 3.5rem;">
+          <a href="menu.html" class="btn btn-outline-forest btn-lg">
+            <span>Buka Seluruh Katalog Menu (15+ Pilihan)</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CUPLIKAN ULASAN PENGUNJUNG
+         ========================================== -->
+    <section class="section section-cream" aria-labelledby="testimonial-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Suara Sahabat Salova</span>
+          <h2 id="testimonial-title" class="section-title">Kesan Mereka yang Telah Singgah</h2>
+          <p class="section-desc">
+            Dari para pencari inspirasi WFC, keluarga yang berlibur, hingga penikmat kopi yang mencari kedalaman rasa.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <!-- Review 1 -->
+          <article class="review-card">
+            <div class="review-card-header">
+              <div class="reviewer-meta">
+                <div class="reviewer-avatar">DW</div>
+                <div>
+                  <div class="reviewer-name">Dimas Wicaksono</div>
+                  <span class="reviewer-tag">Pekerja WFC</span>
+                </div>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-text">
+              "Jujur ini tempat WFC terbaik di sekitar Lembang. Colokan listrik ada di hampir tiap meja, Wi-Fi tembus 90 Mbps stabil banget buat Zoom call. Udara sejuk 19 derajat bikin fokus seharian tanpa butuh AC."
+            </p>
+            <div class="review-footer">
+              <span>14 November 2026</span>
+              <span>👍 42 Terbantu</span>
+            </div>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="review-card">
+            <div class="review-card-header">
+              <div class="reviewer-meta">
+                <div class="reviewer-avatar">AR</div>
+                <div>
+                  <div class="reviewer-name">Anindya &amp; Raka</div>
+                  <span class="reviewer-tag">Pasangan</span>
+                </div>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-text">
+              "Vibes sore harinya magis banget! Pas matahari mulai tenggelam di balik lembah pinus, lampu gantung mulai menyala temaram. Sangat tenang dan estetik buat ngobrol santai. Kopi Pinus Nira-nya juara!"
+            </p>
+            <div class="review-footer">
+              <span>10 November 2026</span>
+              <span>👍 38 Terbantu</span>
+            </div>
+          </article>
+
+          <!-- Review 3 -->
+          <article class="review-card">
+            <div class="review-card-header">
+              <div class="reviewer-meta">
+                <div class="reviewer-avatar">KH</div>
+                <div>
+                  <div class="reviewer-name">Keluarga Hendrawan</div>
+                  <span class="reviewer-tag">Keluarga</span>
+                </div>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-text">
+              "Bawa orang tua dan anak-anak ke sini sangat nyaman. Gazebo kayunya luas, udaranya segar bikin paru-paru bersih, dan ada area rumput aman untuk anak. Nasi Goreng Kecombrang-nya mantap sekali."
+            </p>
+            <div class="review-footer">
+              <span>03 November 2026</span>
+              <span>👍 29 Terbantu</span>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 3.5rem;">
+          <a href="review.html" class="btn btn-outline-forest">
+            <span>Baca 1.280+ Ulasan Lainnya &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CALL TO ACTION / BANNER RESERVASI
+         ========================================== -->
+    <section class="section section-forest" aria-labelledby="cta-booking-title">
+      <div class="container text-center" style="max-width: 840px;">
+        <span class="eyebrow" style="color: #E8B4A2;">Rencanakan Kunjungan Anda</span>
+        <h2 id="cta-booking-title" class="section-title" style="color: #FFFFFF; font-size: clamp(2.4rem, 4.2vw, 3.4rem); margin-bottom: 1.5rem;">
+          Lepaskan Penat, Hirup Udara Pinus yang Menyejukkan
+        </h2>
+        <p class="section-desc" style="color: #D2C9BB; font-size: 1.15rem; margin-bottom: 2.5rem; line-height: 1.8;">
+          Meja dengan pemandangan lembah terbaik dan gazebo keluarga memiliki kuota terbatas setiap harinya demi menjaga ketenangan pengunjung. Amankan area favorit Anda sekarang tanpa ribet.
+        </p>
+        <div style="display: flex; gap: 1.25rem; justify-content: center; flex-wrap: wrap;">
+          <a href="menu.html" class="btn btn-terracotta btn-lg">
+            <span>Pesan Menu &amp; Reservasi Meja</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </a>
+          <a href="contact.html" class="btn btn-outline-light btn-lg">
+            <span>Petunjuk Arah &amp; Lokasi</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <svg class="logo-symbol" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="color: #FAF8F5;">
+              <path d="M20 4C20 4 19 12 14 16C10 19.2 5 20 5 20C5 20 11 22 15 25C19 28 20 36 20 36C20 36 21 28 25 25C29 22 35 20 35 20C35 20 30 19.2 26 16C21 12 20 4 20 4Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M20 4V36" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2 3"/>
+              <circle cx="20" cy="20" r="2.5" fill="#C86D51"/>
+            </svg>
+            <div class="logo-text-wrapper">
+              <span class="logo-name">SALOVA</span>
+              <span class="logo-tagline" style="color: #E8B4A2;">FOREST CAFE</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            Kafe bernuansa alam terbuka kontemporer di kaki bukit pinus Lembang. Ruang singgah estetik untuk menikmati kopi, meredakan kepenatan, dan berkumpul dalam kehangatan.
+          </p>
+          <div class="footer-badges">
+            <span class="footer-badge-item">🌲 1.400 mdpl Pinus</span>
+            <span class="footer-badge-item">☕ 100% Arabika Asli</span>
+            <span class="footer-badge-item">🐕 Pet-Friendly Outdoor</span>
+            <span class="footer-badge-item">⚡ Wi-Fi 100 Mbps</span>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-title">Jelajahi</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="menu.html" class="footer-link">Menu &amp; Pesanan</a></li>
+            <li><a href="galeri.html" class="footer-link">Galeri Suasana</a></li>
+            <li><a href="reservation.html" class="footer-link">Reservasi Meja</a></li>
+            <li><a href="review.html" class="footer-link">Review &amp; Komunitas</a></li>
+            <li><a href="contact.html" class="footer-link">Kontak &amp; Rute</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Hours -->
+        <div>
+          <h4 class="footer-title">Kunjungan</h4>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">📍</span>
+            <span>Jl. Lembah Pinus Asri No. 88, Cikole, Lembang, Jawa Barat 40391</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">🕒</span>
+            <span>
+              <strong>Senin – Kamis:</strong> 09:00 – 22:00 WIB<br>
+              <strong>Jumat – Minggu:</strong> 08:00 – 23:00 WIB
+            </span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="footer-contact-icon">📱</span>
+            <span>WhatsApp: <a href="https://wa.me/6282132647158" target="_blank" rel="noopener" style="color: #EDE8DE; text-decoration: underline;">+62 821-3264-7158</a></span>
+          </div>
+        </div>
+
+        <!-- Newsletter & Warta Hutan -->
+        <div>
+          <h4 class="footer-title">Warta Hutan Pinus</h4>
+          <p class="footer-newsletter-text">
+            Dapatkan info promo akhir pekan, jadwal live acoustic, dan cerita sangrai kopi langsung di kotak masuk Anda.
+          </p>
+          <form class="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="Masukkan alamat email..." required aria-label="Alamat Email">
+            <button type="submit" class="btn btn-terracotta btn-sm">Langganan</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Salova Forest Cafe. Seluruh hak cipta dilindungi undang-undang.
+        </div>
+        <div class="footer-socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="Instagram Salova">IG</a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="TikTok Salova">TK</a>
+          <a href="https://wa.me/6282132647158" target="_blank" rel="noopener" class="social-icon-btn" aria-label="WhatsApp Salova">WA</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       FLOATING FOREST AMBIENCE CONTROLLER
+       ========================================== -->
+  <div class="forest-ambience-floater">
+    <button class="btn-ambience" title="Dengarkan Suara Angin & Ketenangan Hutan">
+      <div class="soundwave-bars">
+        <span class="soundwave-bar"></span>
+        <span class="soundwave-bar"></span>
+        <span class="soundwave-bar"></span>
+        <span class="soundwave-bar"></span>
+      </div>
+      <span class="ambience-status-text">Suara Alam Hutan</span>
+    </button>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" aria-live="polite"></div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
